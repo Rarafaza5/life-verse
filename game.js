@@ -1015,6 +1015,9 @@ function updateActionsTab() {
 
     // 2. LEISURE & SOCIAL
     if (age >= 13) {
+         categories['Outros'].push({
+            icon: '🏳️‍🌈', name: 'Pride', desc: '+30% Todos os Stats', cost: null, cooldown: 'pride', onclick: 'prideAction()'
+        });
         categories['Lazer & Social'].push({
             icon: '📺', name: 'Ver Netflix', desc: '+15 Fel., -5 Int.', cost: null, cooldown: null, onclick: 'watchNetflix()'
         });
@@ -1095,9 +1098,7 @@ function updateActionsTab() {
         categories['Outros'].push({
             icon: '🚗', name: 'Stand de Carros', desc: 'Comprar veículos', cost: null, cooldown: null, onclick: 'showCarDealerMenu()'
         });
-        categories['Outros'].push({
-            icon: '🏳️‍🌈', name: 'Pride', desc: '+30% Todos os Stats', cost: null, cooldown: 'pride', onclick: 'prideAction()'
-        });
+       
     }
 
     let html = '';
